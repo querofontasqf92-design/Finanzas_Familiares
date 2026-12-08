@@ -1,0 +1,38 @@
+[
+    {
+        "concepto": "Hipoteca",
+        "categoria": "Hipoteca",
+        "importe": 336.85,
+        "activo": true
+    },
+    {
+        "concepto": "Préstamo Coche",
+        "categoria": "Préstamo Coche",
+        "importe": 206.40,
+        "activo": true
+    },
+    {
+        "concepto": "Plaza de Garaje",
+        "categoria": "Plaza de Garaje",
+        "importe": 35.00,
+        "activo": true
+    },
+    {
+        "concepto": "Comunidad",
+        "categoria": "Comunidad",
+        "importe": 30.00,
+        "activo": true
+    },
+    {
+        "concepto": "Internet y Móvil",
+        "categoria": "Internet y Móvil",
+        "importe": 37.03,
+        "activo": true
+    },
+    {
+        "concepto": "Abono Carrefour",
+        "categoria": "Abono Carrefour",
+        "importe": 6.00,
+        "activo": true
+    }
+]

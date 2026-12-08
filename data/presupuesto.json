@@ -1,0 +1,40 @@
+{
+    "ingresos": [
+        "Nómina",
+        "IMV",
+        "Renta Agraria / Paro",
+        "Ingresos Extras"
+    ],
+    "gastos_fijos": [
+        "Hipoteca",
+        "Préstamo Coche",
+        "Comunidad",
+        "Plaza de Garaje",
+        "Internet y Móvil",
+        "Abono Carrefour",
+        "Seguros",
+        "Sellos",
+        "Contribución / IBI",
+        "Cuota UGT",
+        "ITV y Mantenimiento"
+    ],
+    "gastos_variables": {
+        "Supermercado": 430.12,
+        "Gasoil": 139.15,
+        "Luz": 90.00,
+        "Agua": 21.29,
+        "Niña": 0.0,
+        "Ropa y Calzado": 0.0,
+        "Casa y Electrodomésticos": 0.0,
+        "Salud, Farmacia y Óptica": 0.0,
+        "Cuidado Personal": 0.0,
+        "Taller y Coche": 0.0,
+        "Ocio y Restauración": 0.0,
+        "Café y Pequeños Gastos": 0.0,
+        "Viajes y Vacaciones": 0.0,
+        "Regalos y Eventos": 0.0,
+        "Compras Online / Bazar": 0.0,
+        "Tabaco y Lotería": 0.0,
+        "Varios / Gestiones": 0.0
+    }
+}
